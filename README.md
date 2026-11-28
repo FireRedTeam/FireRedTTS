@@ -65,15 +65,17 @@ Download the required model files from [**Model_Lists**](https://huggingface.co/
 
 #### Basic Usage
 
+Run this example from the repository root after downloading the checkpoints.
+
 ```python
 import os
-import torchaudio![alt text](image.png)
-from fireredtts.fireredtts import FireRedTTS
+import torchaudio
+from fireredtts.models.fireredtts import FireRedTTS
 
 # acoustic llm decoder
 tts = FireRedTTS(
         config_path="configs/config_24k.json",
-        pretrained_path=<pretrained_models_dir>,
+        pretrained_path="pretrained_models",
   )
 
 
@@ -81,7 +83,7 @@ tts = FireRedTTS(
 # flow matching decoder
 tts = FireRedTTS(
         config_path="configs/config_24k_flow.json",
-        pretrained_path=<pretrained_models_dir>,
+        pretrained_path="pretrained_models",
 )
 """
 
